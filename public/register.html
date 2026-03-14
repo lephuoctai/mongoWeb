@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đăng ký</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a href="index.html" class="logo">LIBRARY</a>
+    <nav class="main-nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="books.html">Sách</a>
+      <a href="events.html">Sự kiện</a>
+      <a href="login.html">Đăng nhập</a>
+    </nav>
+  </header>
+  <main class="container">
+    <form id="registerForm" class="auth-form">
+      <h2>Đăng ký</h2>
+      <label>
+        Họ và tên
+        <input id="registerName" type="text" required />
+      </label>
+      <label>
+        Email
+        <input id="registerEmail" type="email" required />
+      </label>
+      <label>
+        Số điện thoại
+        <input id="registerPhone" type="text" required />
+      </label>
+      <label>
+        Mật khẩu
+        <input id="registerPassword" type="password" required />
+      </label>
+      <button type="submit" class="btn">Đăng ký</button>
+      <p><a href="login.html">Đã có tài khoản?</a></p>
+    </form>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/reservation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

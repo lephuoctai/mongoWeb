@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "full_name": "Quản Trị Viên",
+    "phone_number": "0900123456",
+    "email": "admin@library.test",
+    "address": "123 Admin St",
+    "balance": 0,
+    "currency": "VND",
+    "password": "admin123",
+    "role": "admin",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "username": "librarian",
+    "full_name": "Thủ Thư",
+    "phone_number": "0900765432",
+    "email": "librarian@library.test",
+    "address": "45 Thư Viện",
+    "balance": 0,
+    "currency": "VND",
+    "password": "lib123",
+    "role": "librarian",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "username": "reader1",
+    "full_name": "Nguyễn Văn A",
+    "phone_number": "0123456789",
+    "email": "reader1@library.test",
+    "address": "10 Đường A",
+    "balance": 150000,
+    "currency": "VND",
+    "password": "reader123",
+    "role": "reader",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "username": "reader2",
+    "full_name": "Trần Thị B",
+    "phone_number": "0987654321",
+    "email": "reader2@library.test",
+    "address": "22 Đường B",
+    "balance": 20000,
+    "currency": "VND",
+    "password": "reader234",
+    "role": "reader",
+    "status": "inactive"
+  }
+]
+

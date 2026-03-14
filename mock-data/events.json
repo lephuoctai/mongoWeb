@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "event_name": "Hoạt động trưng bày sách kỷ niệm 96 năm",
+    "organizer": "Inspire Library",
+    "anniversary_year": 96,
+    "objectives": [
+      "Tuyên truyền, giáo dục truyền thống",
+      "Bồi dưỡng nhận thức chính trị",
+      "Giới thiệu tài liệu lịch sử"
+    ],
+    "time_range": {
+      "start_date": "2026-01-15",
+      "end_date": "2026-02-28"
+    },
+    "location": "Lầu 1 - Thư viện",
+    "content_details": [
+      "Giới thiệu các đầu sách tiêu biểu",
+      "Trưng bày tài liệu về tư tưởng Hồ Chí Minh",
+      "Trưng bày theo chủ đề"
+    ],
+    "features": {
+      "applied_technology": "AR",
+      "multimedia_content": ["Video giới thiệu", "Tài liệu số"]
+    }
+  },
+  {
+    "id": 2,
+    "event_name": "Workshop kỹ năng viết",
+    "organizer": "Thư viện",
+    "anniversary_year": null,
+    "objectives": ["Nâng cao kỹ năng viết", "Tương tác với tác giả"],
+    "time_range": {"start_date": "2026-03-10","end_date":"2026-03-10"},
+    "location": "Phòng học 2",
+    "content_details": ["Bài giảng", "Thực hành viết"],
+    "features": {"applied_technology":"","multimedia_content":[]}
+  },
+  {
+    "id": 3,
+    "event_name": "Tuần lễ sách sinh viên",
+    "organizer": "Đoàn trường",
+    "anniversary_year": null,
+    "objectives": ["Khuyến khích đọc sách", "Giao lưu tác giả trẻ"],
+    "time_range": {"start_date":"2026-04-05","end_date":"2026-04-12"},
+    "location":"Hội trường",
+    "content_details": ["Trưng bày", "Talkshow"],
+    "features": {"applied_technology":"","multimedia_content":["Poster"]}
+  },
+  {
+    "id": 4,
+    "event_name": "Buổi giới thiệu tài liệu nghiên cứu",
+    "organizer": "Khoa lịch sử",
+    "anniversary_year": null,
+    "objectives": ["Chia sẻ nghiên cứu", "Kết nối học giả"],
+    "time_range": {"start_date":"2026-05-20","end_date":"2026-05-20"},
+    "location":"Phòng hội thảo",
+    "content_details": ["Báo cáo", "Thảo luận"],
+    "features": {"applied_technology":"","multimedia_content":[]}
+  }
+]
+
